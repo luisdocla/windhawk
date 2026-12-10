@@ -1,6 +1,6 @@
 # AppGroups
 
-**Seus Grupos Snap viram um botão só na barra de tarefas.**
+**Janelas lado a lado viram um só grupo na barra de tarefas.**
 
 ## Demonstrações
 
@@ -68,7 +68,7 @@ em `%LOCALAPPDATA%\AppGroups`.
 
 ## English
 
-AppGroups turns each Windows Snap Group into a **single taskbar button** with
+AppGroups turns windows you snap side by side into a **single taskbar button** with
 stacked app icons, an automatic name, a composite preview and a single Alt+Tab
 entry. One click minimizes or restores the whole group. Open groups can be saved
 from the AppGroups tray icon and reopened, already snapped, with one click.
