@@ -5,6 +5,7 @@
 // @description:pt-BR Agrupa as janelas encaixadas lado a lado em um só botão da barra de tarefas, com prévia, Alt+Tab e grupos salvos
 // @version         1.1.0
 // @author          Luis Carvalho
+// @github          https://github.com/luisdocla
 // @include         explorer.exe
 // @architecture    x86-64
 // @compilerOptions -lcomctl32 -luser32 -lole32 -loleaut32 -lruntimeobject -lshell32 -luuid -lgdi32 -ldwmapi -ladvapi32 -lversion -lpropsys -lmsimg32
