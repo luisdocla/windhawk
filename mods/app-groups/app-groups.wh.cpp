@@ -1,8 +1,8 @@
 // ==WindhawkMod==
 // @id              app-groups
 // @name            AppGroups
-// @description     One taskbar button for each Windows Snap Group, with automatic names, Alt+Tab entry and saved groups
-// @description:pt-BR Um único botão na barra de tarefas para cada Grupo Snap, com nome automático, Alt+Tab e grupos salvos
+// @description     Groups windows snapped side by side into one taskbar button, with previews, Alt+Tab and saved groups
+// @description:pt-BR Agrupa as janelas encaixadas lado a lado em um só botão da barra de tarefas, com prévia, Alt+Tab e grupos salvos
 // @version         1.1.0
 // @author          Luis Carvalho
 // @include         explorer.exe
@@ -15,7 +15,7 @@
 /*
 # AppGroups
 
-**Seus Grupos Snap viram um botão só na barra de tarefas.**
+**Janelas lado a lado viram um só grupo na barra de tarefas.**
 
 ## Demonstrações
 
@@ -77,7 +77,7 @@ em `%LOCALAPPDATA%\AppGroups`.
 
 ## English
 
-AppGroups turns each Windows Snap Group into a **single taskbar button** with
+AppGroups turns windows you snap side by side into a **single taskbar button** with
 stacked app icons, an automatic name, a composite preview and a single Alt+Tab
 entry. One click minimizes or restores the whole group. Open groups can be saved
 from the AppGroups tray icon and reopened, already snapped, with one click.
