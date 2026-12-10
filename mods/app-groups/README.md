@@ -29,12 +29,6 @@ clique para minimizar ou trazer tudo de volta.
 - **Alt+Tab limpo.** O grupo aparece como um item só (pode ser desligado).
 - **Grupos salvos.** Salve um grupo e reabra os apps já encaixados com um clique.
 
-## Instalação
-
-1. No Windhawk, abra **Criar um novo mod** no modo de edição.
-2. Substitua o conteúdo do editor pelo [código completo do AppGroups](app-groups.wh.cpp).
-3. Compile e habilite o mod. Encaixe duas ou mais janelas para criar um grupo.
-
 ## Como usar
 
 1. Encaixe as janelas como você já faz (arrastando, **Win + setas** ou **Win + Z**).
